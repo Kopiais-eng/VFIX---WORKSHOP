@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--1. The Base Theme -->
+    <style name="Base.Theme.Workshopapp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#9C27B0</item>
+    </style>
+
+    <!-- 2. The Active Theme (MUST match the name in AndroidManifest) -->
+    <style name="Theme.Workshopapp" parent="Base.Theme.Workshopapp" />
+
+    <!-- 3. Styles for ImageViews -->
+    <style name="RoundedCorners" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">60dp</item>
+    </style>
+
+    <style name="Circle" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="RoundedImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

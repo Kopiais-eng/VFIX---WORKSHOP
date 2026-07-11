@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".uploadVideo">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#9C27B0"
+        android:elevation="0dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#FFFFFF"
+            android:text="Cancel"
+            android:textColor="#9C27B0"
+            app:cornerRadius="10dp" />
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <ImageView
+        android:id="@+id/image_preview"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="0dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/avatar"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="-5dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="-5dp"
+        android:layout_marginBottom="-20dp"
+        app:cardBackgroundColor="#000000"
+        app:cardCornerRadius="30dp"
+        app:layout_constraintTop_toBottomOf="@+id/image_preview"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progress_indicator"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:indeterminate="false"
+                android:visibility="invisible"
+                android:layout_marginTop="30dp"
+                app:indicatorColor="#00E5FF"
+                app:layout_constraintTop_toTopOf="parent"
+                app:trackColor="#3300E5FF"
+                app:trackCornerRadius="20dp"
+                app:trackThickness="5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/lesson"
+                android:text="Select Type Of Category For Your Video"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/progress_indicator"/>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/categoryToggleGroup"
+                android:layout_marginTop="10dp"
+                android:gravity="center_horizontal"
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                app:layout_constraintTop_toBottomOf="@+id/lesson">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonBike"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bike"
+                    android:textColor="@color/button_text_selector"
+                    android:checkable="true"
+                    app:backgroundTint="@color/button_active_selector"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="@null"
+                    />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonCar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Car"
+                    android:textColor="@color/button_text_selector"
+                    android:checkable="true"
+                    app:backgroundTint="@color/button_active_selector"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="@null" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonOther"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Others"
+                    android:textColor="@color/button_text_selector"
+                    android:checkable="true"
+                    app:backgroundTint="@color/button_active_selector"
+                    app:cornerRadius="10dp"
+                    app:strokeColor="@null" />
+
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <EditText
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"
+                android:hint="Enter Your Title"
+                android:background="@drawable/rounded_edittext"
+                android:textColorHint="#9C27B0"
+                android:padding="10dp"
+                app:cornerRadius="10dp"
+                app:layout_constraintTop_toBottomOf="@+id/categoryToggleGroup"
+                />
+
+            <EditText
+                android:id="@+id/description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"
+                android:hint="Enter Your Description"
+                android:background="@drawable/rounded_edittext"
+                android:inputType="textMultiLine"
+                android:padding="10dp"
+                android:textColorHint="#9C27B0"
+                app:layout_constraintTop_toBottomOf="@+id/title"
+                />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/select_video"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="#32FF06"
+                android:padding="10dp"
+                android:text="Select Video"
+                app:cornerRadius="10dp"
+                app:layout_constraintTop_toBottomOf="@+id/description" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/upload_video"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:padding="10dp"
+                android:text="Upload Video"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="10dp"
+                app:layout_constraintTop_toBottomOf="@+id/select_video" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

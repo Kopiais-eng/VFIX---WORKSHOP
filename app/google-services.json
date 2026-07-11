@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "309621444540",
+    "firebase_url": "https://fyp-project-4f7f9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fyp-project-4f7f9",
+    "storage_bucket": "fyp-project-4f7f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309621444540:android:7e0320db17d2743f5f65b9",
+        "android_client_info": {
+          "package_name": "com.example.fypproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN_XLdI9u4b9EoUNZnU6f9lR5rZQuLfwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309621444540:android:01859c15058883835f65b9",
+        "android_client_info": {
+          "package_name": "com.example.workshopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN_XLdI9u4b9EoUNZnU6f9lR5rZQuLfwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
